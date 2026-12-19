@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fingertrail privacy</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><div><h1>Privacy</h1><p>Fingertrail for iPhone, updated 18 December 2026</p></div></header>
+<section>
+<p>Fingertrail has no accounts, no analytics and no ads, and does not track you. It never asks for your location.</p>
+<h2>What leaves your phone</h2>
+<p><strong>Your search.</strong> What you type under "Where are you going?" goes to Apple's map search, under Apple's privacy policy.</p>
+<p><strong>The area to draw.</strong> To fetch streets, the app sends the centre of a map square about 330 metres across around the place you picked. It goes to a small relay we run on Cloudflare, which gets the streets from public OpenStreetMap (Overpass) servers. The relay keeps each map square for up to 90 days so it can answer again, with nothing about who asked for it. To stop abuse it counts requests per internet address for about a minute, without writing the address down; request logging is switched off. Cloudflare handles the connection under its own policy.</p>
+<p>If the relay does not answer, your phone asks the public server overpass-api.de directly. That server then sees your internet address along with the map square, under its own policy.</p>
+<p><strong>Links you open</strong>, such as the map's website, work as in any browser.</p>
+<h2>What stays on your phone</h2>
+<p>Saved intersections, the map squares they came from, and your settings. Deleting the app deletes them.</p>
+<h2>Contact</h2>
+<p><a href="https://github.com/pedrumshokouhi/fingertrail/issues">Open an issue on GitHub</a>.</p>
+</section>
+<nav><a href="index.html">Fingertrail</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<footer>© 2026 Pedrum Shokouhi</footer>
+</main>
+</body>
+</html>
